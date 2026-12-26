@@ -1,0 +1,4 @@
+# The launcher's text MGT SAM Coupé.
+title MetalCoupe
+kind system
+text MGT SAM Coupé.

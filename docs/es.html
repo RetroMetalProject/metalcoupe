@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later
+     Copyright (c) 2026 David Crespo Tascón
+     La guía de MetalCoupe, en español (la traducción de en.html). Solo MetalCoupe: la tarjeta, el launcher y las secciones
+     que comparten todas las apps están en la guía de RetroMetal (guides/retrometal/ de RaspMetal, en las Pages del
+     repositorio launcher), enlazada desde aquí. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía de MetalCoupe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="name" href="#top">METALCOUPE</a>
+  <span class="lang"><a href="en.html">English</a> <a class="on" href="es.html">Español</a></span>
+  <span class="stripes" aria-hidden="true"></span>
+</header>
+
+<main id="top">
+<h1 class="title">METALCOUPE</h1>
+<p class="lead">El SAM Coupé para la Raspberry Pi · versión 0.5.0 beta</p>
+
+<nav class="toc">
+<ol>
+  <li><a href="#start">Para empezar</a></li>
+  <li><a href="#need">Qué necesita MetalCoupe</a></li>
+  <li><a href="#outer">La pantalla exterior</a></li>
+  <li><a href="#play">GAMES: jugar a un juego</a></li>
+  <li><a href="#saving">Discos que guardan</a></li>
+  <li><a href="#controls">Controles</a></li>
+  <li><a href="#menu">El menú durante una partida</a></li>
+  <li><a href="#settings">SETTINGS y ABOUT</a></li>
+  <li><a href="#trouble">Problemas y soluciones</a></li>
+  <li><a href="#credits">Créditos y licencias</a></li>
+</ol>
+</nav>
+
+<h2 id="start"><span class="n">1.</span> Para empezar</h2>
+<p>MetalCoupe es el SAM Coupé, el ordenador doméstico de MGT de 1989, en la Raspberry Pi, con el núcleo de SimCoupe, de
+Simon Owen. Es una de las apps de
+RetroMetal, una tarjeta para la Raspberry Pi que arranca en un menú, el launcher. La
+<a href="https://retrometalproject.github.io/launcher/es.html">guía de RetroMetal</a> explica la tarjeta y el launcher;
+en resumen:</p>
+<ol class="steps">
+  <li>Prepara una tarjeta de RetroMetal: descarga la tarjeta de inicio y descomprímela en una tarjeta micro SD en FAT32
+  (<a href="https://retrometalproject.github.io/launcher/es.html#card">guía de RetroMetal, 3</a>).</li>
+  <li>Arranca la Pi con ella, con la red funcionando: un cable, o la Wi-Fi conectada en NETWORK
+  (<a href="https://retrometalproject.github.io/launcher/es.html#network">5</a>).</li>
+  <li>En CATALOG, pon el cursor sobre MetalCoupe y pulsa <kbd>ENTER</kbd> dos veces
+  (<a href="https://retrometalproject.github.io/launcher/es.html#catalog">6</a>).</li>
+  <li>En APPS, arranca MetalCoupe (<a href="https://retrometalproject.github.io/launcher/es.html#apps">7</a>).</li>
+  <li>Copia tus juegos en la tarjeta y arranca uno desde GAMES (sección 4).</li>
+</ol>
+<p>La ROM del SAM y SAMDOS 2, su sistema de disco, vienen con MetalCoupe. Los juegos los pones tú.</p>
+<p>Las secciones FILES, INPUT y NETWORK de MetalCoupe, y las filas de vídeo de sus SETTINGS, son las del launcher: las
+explica la guía de RetroMetal.</p>
+
+<h2 id="need"><span class="n">2.</span> Qué necesita MetalCoupe</h2>
+<ul>
+  <li>Una <b>Raspberry Pi 3 Model B o B+</b>, una <b>Raspberry Pi 4 Model B</b>, una <b>Raspberry Pi 400</b> o una
+  <b>Raspberry Pi 5</b>, con lo que indica la
+  <a href="https://retrometalproject.github.io/launcher/es.html#need">guía de RetroMetal</a>: una tarjeta, una pantalla,
+  la red.</li>
+  <li>Un <b>teclado USB</b>: el SAM es un ordenador, y muchos juegos usan sus teclas. Los mandos USB son opcionales:
+  los dos primeros son los dos joysticks del SAM. Un <b>ratón USB</b>, también opcional, es el ratón del SAM.</li>
+  <li><b>Tus juegos</b>: imágenes de disco (<code>.dsk</code>, <code>.mgt</code>, <code>.sad</code>,
+  <code>.sbt</code>).</li>
+</ul>
+
+<h2 id="outer"><span class="n">3.</span> La pantalla exterior</h2>
+<p>Es la pantalla propia de MetalCoupe, la que se ve mientras el SAM no está en marcha. Tiene seis secciones en la parte de
+arriba:</p>
+<ul>
+  <li><b>GAMES</b>: tus discos (sección 4);</li>
+  <li><b>FILES</b>, <b>INPUT</b>, <b>NETWORK</b>: como en el launcher (guía de RetroMetal,
+  <a href="https://retrometalproject.github.io/launcher/es.html#files">8</a>,
+  <a href="https://retrometalproject.github.io/launcher/es.html#input">9</a> y
+  <a href="https://retrometalproject.github.io/launcher/es.html#network">5</a>);</li>
+  <li><b>SETTINGS</b>: la imagen y el sonido (sección 8);</li>
+  <li><b>ABOUT</b>: la versión, los créditos y los datos técnicos.</li>
+</ul>
+<table class="keys">
+  <tr><th>Teclado</th><th>Mando</th><th></th></tr>
+  <tr><td><kbd>CTRL</kbd>+<kbd>←</kbd> <kbd>→</kbd>, <kbd>Mayús</kbd>+<kbd>Tab</kbd> <kbd>Tab</kbd></td><td>LB, RB</td><td>la sección anterior o la siguiente</td></tr>
+  <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>cruceta arriba, abajo</td><td>moverse</td></tr>
+  <tr><td><kbd>←</kbd> <kbd>→</kbd>, <kbd>RePág</kbd> <kbd>AvPág</kbd></td><td>cruceta izquierda, derecha</td><td>en una lista, una página; en una fila que se muestra como &lt; valor &gt;, cambiarla</td></tr>
+  <tr><td><kbd>Inicio</kbd> <kbd>Fin</kbd></td><td></td><td>el primero, el último</td></tr>
+  <tr><td><kbd>ENTER</kbd></td><td>A, Start</td><td>abrir una carpeta, o arrancar un juego</td></tr>
+  <tr><td><kbd>ESC</kbd>, <kbd>Retroceso</kbd></td><td>B</td><td>subir una carpeta</td></tr>
+</table>
+<p>La línea al pie de la pantalla muestra las teclas de cada sección. Cuando no hay carpeta a la que subir,
+<kbd>ESC</kbd> pregunta «ESC again: exit to the launcher».</p>
+
+<h2 id="play"><span class="n">4.</span> GAMES: jugar a un juego</h2>
+<p>Copia tus discos en la tarjeta desde un ordenador, o con el servidor de archivos
+(<a href="https://retrometalproject.github.io/launcher/es.html#network">guía de RetroMetal, 5.2</a>). Mejor en una
+carpeta <code>SAMCOUPE</code> en la raíz de la tarjeta: GAMES se abre en ella si existe. Cualquier otra carpeta también
+sirve. Pon el cursor sobre un disco y pulsa <kbd>ENTER</kbd>.</p>
+<figure><img src="images/games.png" alt="GAMES" width="1280" height="720">
+<figcaption>GAMES: los discos de una carpeta.</figcaption></figure>
+<ul>
+  <li><b>El disco arranca solo.</b> MetalCoupe enciende el SAM con el disco en la unidad 1 y arranca desde él.</li>
+  <li><b>El encendido y la carga van más rápido que en un SAM de verdad.</b> El sonido puede entrecortarse mientras carga
+  un disco; va bien en cuanto el juego está en marcha.</li>
+  <li><b>Un disco sin sistema propio</b> arranca con SAMDOS 2, que MetalCoupe lleva dentro.</li>
+  <li><b>Algunos discos traen varios juegos</b> y muestran un menú: pulsa el número del juego. Otros se quedan en BASIC:
+  mira la sección 9.</li>
+</ul>
+<figure><img src="images/game.png" alt="Un juego en marcha" width="1280" height="720">
+<figcaption>Un juego arrancado desde GAMES.</figcaption></figure>
+<p>Para salir de un juego: <kbd>F12</kbd> para el menú, y luego EXIT TO MENU (sección 7).</p>
+
+<h2 id="saving"><span class="n">5.</span> Discos que guardan</h2>
+<p>Lo que guarda un juego o el BASIC va a la imagen de disco de tu tarjeta, como en un disco de verdad: récords, partidas,
+tus propios programas.</p>
+<ul>
+  <li><b>Espera dos segundos</b> después de guardar antes de salir del juego o apagar la Pi: la tarjeta se escribe cuando
+  se para la unidad de disco del SAM.</li>
+  <li><b>Guarda una copia</b> de los discos que te importen: un juego puede cambiar su propio disco.</li>
+  <li>MetalCoupe no guarda estados: una partida solo se guarda como lo haga el propio juego.</li>
+</ul>
+
+<h2 id="controls"><span class="n">6.</span> Controles</h2>
+<h3>6.1 El teclado</h3>
+<p>El teclado del PC es el del SAM, cada tecla en su mismo sitio, ponga lo que ponga en ella.</p>
+<table class="keys">
+  <tr><th>Tecla del PC</th><th>El SAM</th></tr>
+  <tr><td>Letras, números, <kbd>ENTER</kbd>, <kbd>ESC</kbd>, <kbd>Tab</kbd>, <kbd>Bloq Mayús</kbd>, las flechas</td><td>las mismas</td></tr>
+  <tr><td><kbd>F1</kbd> a <kbd>F9</kbd>, <kbd>F10</kbd></td><td>F1 a F9, F0</td></tr>
+  <tr><td>El teclado numérico</td><td>F0 a F9</td></tr>
+  <tr><td><kbd>CTRL</kbd> izquierdo</td><td>SYMBOL</td></tr>
+  <tr><td><kbd>CTRL</kbd> derecho, <kbd>Alt</kbd> izquierdo</td><td>CNTRL</td></tr>
+  <tr><td><kbd>AltGr</kbd>, la tecla a la izquierda del <kbd>1</kbd></td><td>EDIT</td></tr>
+  <tr><td><kbd>Retroceso</kbd></td><td>DELETE</td></tr>
+  <tr><td><kbd>Insert</kbd></td><td>INV</td></tr>
+  <tr><td>Las dos teclas a la derecha del <kbd>0</kbd></td><td>- y +</td></tr>
+  <tr><td>Las dos teclas a la derecha de la <kbd>P</kbd></td><td>= y "</td></tr>
+  <tr><td>Las dos teclas a la derecha de la <kbd>L</kbd> (en un teclado español, <kbd>Ñ</kbd> y <kbd>´</kbd>)</td><td>; y :</td></tr>
+  <tr><td><kbd>F11</kbd></td><td>el OSD, sí o no (sección 7)</td></tr>
+  <tr><td><kbd>F12</kbd></td><td>el menú de MetalCoupe (sección 7); pulsado 2 segundos, vuelta al launcher</td></tr>
+</table>
+
+<h3>6.2 Mandos y ratón</h3>
+<p>Los mandos USB son los joysticks del SAM (INPUT muestra qué mando es cada jugador:
+<a href="https://retrometalproject.github.io/launcher/es.html#input">guía de RetroMetal, 9</a>). Los botones de cualquier
+mando se pueden cambiar en INPUT (<a href="https://retrometalproject.github.io/launcher/es.html#input">9.1</a>).</p>
+<table class="keys">
+  <tr><th>Mando</th><th></th></tr>
+  <tr><td>Cruceta o joystick izquierdo</td><td>el joystick</td></tr>
+  <tr><td>A, B, X o Y</td><td>disparo</td></tr>
+  <tr><td>Home</td><td>el menú de MetalCoupe</td></tr>
+  <tr><td>Select + Start, pulsados</td><td>vuelta al launcher</td></tr>
+</table>
+<ul>
+  <li>En el SAM los joysticks pulsan teclas: el <b>primer mando</b> es del 6 al 0, que los juegos llaman joystick 1 o
+  Sinclair; el <b>segundo</b> es del 1 al 5.</li>
+  <li>Muchos juegos preguntan antes: elige el joystick en el menú del propio juego.</li>
+  <li>Un <b>ratón USB</b> es el ratón del SAM, para los juegos hechos para él, como Lemmings.</li>
+</ul>
+
+<h2 id="menu"><span class="n">7.</span> El menú durante una partida</h2>
+<p><kbd>F12</kbd> (el botón Home de un mando) abre el menú de MetalCoupe sobre el SAM en pausa; <kbd>F12</kbd> otra vez,
+o CONTINUE, lo cierra. <kbd>↑</kbd> <kbd>↓</kbd> eligen una fila, <kbd>←</kbd> <kbd>→</kbd> la cambian,
+<kbd>ENTER</kbd> la ejecuta.</p>
+<figure><img src="images/menu.png" alt="El menú durante una partida" width="1280" height="720">
+<figcaption>El menú sobre un juego.</figcaption></figure>
+<table class="keys">
+  <tr><th>Fila</th><th></th></tr>
+  <tr><td>CONTINUE</td><td>vuelve al juego</td></tr>
+  <tr><td>VIDEO CROP</td><td>cuánta imagen muestra una pantalla HDMI a 720p o 1080p (8.1)</td></tr>
+  <tr><td>VIDEO SCALING</td><td>AREA, HW 2X o INTEGER, en HDMI (8.1)</td></tr>
+  <tr><td>TIMING</td><td>MACHINE (la predeterminada): la velocidad y el sonido reales del SAM, pero en una pantalla de
+  60 Hz el movimiento puede dar saltitos. VIDEO: movimiento suave, pero en una pantalla de 60 Hz el SAM va más rápido,
+  y su sonido más agudo. El SAM va a 50 Hz: en una pantalla de 50 Hz las dos son iguales.</td></tr>
+  <tr><td>VIDEO MODE</td><td>el modo de vídeo, como en SETTINGS
+  (<a href="https://retrometalproject.github.io/launcher/es.html#settings">guía de RetroMetal, 10.1</a>)</td></tr>
+  <tr><td>OSD</td><td>unas cifras arriba a la derecha, sí o no: la velocidad, la carga, la temperatura de la Pi</td></tr>
+  <tr><td>BUTTONS</td><td>intercambia los dos botones de disparo de un mando; en el SAM los dos disparan, así que no
+  cambia nada</td></tr>
+  <tr><td>NMI</td><td>el botón BREAK del SAM: vuelve al BASIC, si el programa lo permite</td></tr>
+  <tr><td>RESET</td><td>el botón de reinicio del SAM; el disco vuelve a arrancar: <kbd>ENTER</kbd> y otra vez
+  <kbd>ENTER</kbd></td></tr>
+  <tr><td>CONTROLS</td><td>las teclas y los mandos en pantalla, en dos páginas (<kbd>←</kbd> <kbd>→</kbd>)</td></tr>
+  <tr><td>EXIT TO MENU</td><td>vuelve a la pantalla exterior: <kbd>ENTER</kbd> y otra vez <kbd>ENTER</kbd></td></tr>
+  <tr><td>EXIT TO LAUNCHER</td><td>vuelve al launcher: <kbd>ENTER</kbd> y otra vez <kbd>ENTER</kbd></td></tr>
+</table>
+
+<h2 id="settings"><span class="n">8.</span> SETTINGS y ABOUT</h2>
+<p>Los SETTINGS de MetalCoupe tienen las filas de vídeo del launcher, VIDEO OUTPUT y VIDEO MODE
+(<a href="https://retrometalproject.github.io/launcher/es.html#settings">guía de RetroMetal, 10</a>), y estas
+propias:</p>
+<table class="keys">
+  <tr><th>Fila</th><th></th></tr>
+  <tr><td>VIDEO CROP</td><td>cuánta imagen se ve; en HDMI a 720p y 1080p (8.1)</td></tr>
+  <tr><td>VIDEO SCALING</td><td>AREA, HW 2X o INTEGER; en HDMI (8.1)</td></tr>
+  <tr><td>TIMING</td><td>como en el menú (sección 7)</td></tr>
+  <tr><td>AUDIO OUTPUT</td><td>en HDMI, el sonido por HDMI o por el JACK de 3,5 mm (una Pi 3 o una Pi 4 Model B). Una
+  pantalla sin sonido, como un monitor DVI, lo recibe por el jack. En vídeo compuesto el sonido va siempre por el
+  jack.</td></tr>
+  <tr><td>AUDIO GAIN</td><td>el volumen: 1X, 2X, 4X u 8X, uno para HDMI y otro para el jack. Por encima del valor por
+  defecto, «warning: audio may clip»: los sonidos más fuertes pueden distorsionarse.</td></tr>
+  <tr><td>AUDIO CHANNELS</td><td>STEREO, o MONO: los dos lados mezclados, para una tele con un solo altavoz</td></tr>
+  <tr><td>LINK</td><td>para desarrollo; desactivado en tu tarjeta</td></tr>
+  <tr><td>RESTART</td><td>reinicia la Pi y vuelve a MetalCoupe: <kbd>ENTER</kbd> y otra vez <kbd>ENTER</kbd></td></tr>
+  <tr><td>EXIT</td><td>vuelve al launcher: <kbd>ENTER</kbd> y otra vez <kbd>ENTER</kbd></td></tr>
+  <tr><td>HIDDEN</td><td>los nombres que no aparecen en las listas: los archivos propios de la Pi y los indicados en un
+  <code>ignore.txt</code> en la raíz de la tarjeta (un nombre, o una ruta con <code>/</code>, uno por línea;
+  <code>*</code> sustituye a cualquier secuencia de caracteres)</td></tr>
+</table>
+<p><kbd>←</kbd> <kbd>→</kbd> cambian una fila que se muestra como &lt; valor &gt;.</p>
+
+<h3>8.1 Cómo llena la imagen la pantalla</h3>
+<p>En HDMI a 720p y 1080p, dos ajustes eligen cómo llena la imagen la pantalla, en SETTINGS o en el menú durante una
+partida:</p>
+<ul>
+  <li><b>VIDEO CROP</b>: NONE muestra la imagen entera; 270P, 256P, 240P (por defecto) y 216P muestran solo esas líneas
+  centrales, más grandes.</li>
+  <li><b>VIDEO SCALING</b>: AREA (por defecto) llena el alto de la pantalla, suavizada; HW 2X duplica la imagen y deja
+  que la Pi la escale a la pantalla; INTEGER es la más nítida, cada píxel el mismo número entero de píxeles de la
+  pantalla, dentro de un marco negro.</li>
+</ul>
+<p>Las teclas de función son del SAM, así que estos dos ajustes se cambian en SETTINGS o en el menú, no con una
+tecla.</p>
+
+<h3>8.2 ABOUT</h3>
+<p>ABOUT muestra la versión y la compilación de MetalCoupe, su licencia y sus créditos. <kbd>ENTER</kbd> muestra la página
+técnica, y <kbd>ENTER</kbd> otra vez vuelve: la placa, su procesador, la memoria, la tarjeta, el vídeo, el sonido, la
+red y los dispositivos USB.</p>
+<figure><img src="images/about.png" alt="ABOUT" width="1280" height="720"></figure>
+<p>MetalCoupe se actualiza desde CATALOG en el launcher
+(<a href="https://retrometalproject.github.io/launcher/es.html#catalog">guía de RetroMetal, 6</a>). Actualizarlo o
+borrarlo deja la carpeta <code>SAMCOUPE</code> como está: tus juegos se quedan.</p>
+
+<h2 id="trouble"><span class="n">9.</span> Problemas y soluciones</h2>
+<p>Para la imagen, la red y los mandos, mira la sección
+<a href="https://retrometalproject.github.io/launcher/es.html#trouble">Problemas y soluciones de la guía de RetroMetal</a>.</p>
+<table class="keys">
+  <tr><th>Qué pasa</th><th>Qué hacer</th></tr>
+  <tr><td>«No disks here.»</td><td>La carpeta no tiene discos: copia en ella tus juegos, o ve a otra
+  carpeta (sección 4).</td></tr>
+  <tr><td>Un disco se queda en BASIC, con un mensaje al pie de la pantalla</td><td>No tiene ningún programa que arranque
+  solo. Escribe <code>DIR</code> y <kbd>ENTER</kbd> para ver sus archivos, y luego <code>LOAD "nombre"</code> y
+  <kbd>ENTER</kbd> (las " están en la segunda tecla a la derecha de la <kbd>P</kbd>).</td></tr>
+  <tr><td>Pantalla negra después de arrancar un disco</td><td>Dale medio minuto: algunos cargan en varias partes.</td></tr>
+  <tr><td>Un problema con la emulación</td><td>Cuéntanoslo en
+  <a href="https://github.com/RetroMetalProject/metalcoupe/issues">la página de MetalCoupe</a>, no al autor de SimCoupe: este
+  no es el SimCoupe oficial.</td></tr>
+  <tr><td>Un juego no responde</td><td><kbd>F12</kbd> y luego RESET o EXIT TO MENU.</td></tr>
+  <tr><td>Un mando no hace nada en un juego</td><td>INPUT: ¿es el jugador 1 o el 2? Además, el juego tiene que estar
+  configurado para joystick.</td></tr>
+  <tr><td>El movimiento da saltitos</td><td>El SAM va a 50 Hz: elige un VIDEO MODE de 50 Hz, como HDMI 720p50, o
+  TIMING VIDEO (sección 7).</td></tr>
+  <tr><td>La imagen sale cortada arriba y abajo, o pequeña</td><td>VIDEO CROP: NONE la muestra entera, 270P y las demás
+  menos, más grande; VIDEO SCALING (8.1).</td></tr>
+  <tr><td>El sonido se oye bajo, o distorsiona</td><td>SETTINGS, AUDIO GAIN: más alto o más bajo (sección 8).</td></tr>
+  <tr><td>La pantalla HDMI no tiene sonido</td><td>En una Pi 3 o 4, SETTINGS, AUDIO OUTPUT: HDMI. Una pantalla sin
+  sonido, como un monitor DVI, lo tiene en el jack de la Pi (sección 8).</td></tr>
+</table>
+
+<h2 id="credits"><span class="n">10.</span> Créditos y licencias</h2>
+<p>MetalCoupe © 2026 David Programa. Es software libre bajo la Licencia Pública General de GNU, versión 3 o cualquier
+versión posterior; su código fuente está en
+<a href="https://github.com/RetroMetalProject/metalcoupe">github.com/RetroMetalProject/metalcoupe</a>. La ROM del SAM y
+SAMDOS 2 vienen con él y no están bajo esa licencia.</p>
+<p><b>MetalCoupe no es el SimCoupe oficial.</b> Usa el núcleo de
+<a href="https://github.com/simonowen/simcoupe">SimCoupe 1.2.17</a>, modificado; su autor no le da soporte.</p>
+<p>La emulación: <a href="https://github.com/simonowen/simcoupe">SimCoupe</a> 1.2.17, de Simon Owen, el emulador de SAM
+Coupé que es el corazón de MetalCoupe, empezado por Allan Skillman, con la contención de la CPU y el sonido de Dave
+Laundon. En él: <a href="https://github.com/stripwax/SAASound">SAASound</a>, de Dave Hooper, el chip de sonido SAA1099; el
+<a href="https://github.com/kosarev/z80">Z80</a>, de Ivan Kosarev; reSID, de Dag Lem, el SID; y Blip Buffer, de Shay Green.
+El Dr. Andy Wright, por la ROM del SAM y el permiso a SimCoupe para distribuirla; Miles Gordon Technology, por el SAM Coupé
+y SAMDOS 2.</p>
+<p>La plataforma: <a href="https://github.com/rsta2/circle">Circle</a>, de Rene Stange, el entorno C++ bare metal para
+la Raspberry Pi sobre el que está construido, con FatFs de ChaN, el código de arranque de la Pi 4 (Raspberry Pi Ltd y
+Stephen Warren) y el controlador Wi-Fi portado de Plan 9; <a href="https://github.com/smuehlst/circle-stdlib">circle-stdlib</a>,
+de Stephan Mühlstrasser, con <a href="https://github.com/smuehlst/circle-newlib">newlib para Circle</a>: las bibliotecas
+estándar de C y C++; <a href="https://github.com/rsta2/hostap">hostap</a>, la versión de Circle del hostapd /
+wpa_supplicant de Jouni Malinen: la Wi-Fi; <a href="https://terminus-font.sourceforge.net">Terminus</a>, de Dimitar
+Zhekov, tal como la distribuye console-setup de Debian: las fuentes de la pantalla y de la página del servidor de
+archivos; <a href="https://github.com/nayuki/QR-Code-generator">QR Code generator</a>, de Project Nayuki: el código QR
+del servidor de archivos; el <a href="https://github.com/raspberrypi/firmware">firmware de la Raspberry Pi</a> y sus
+árboles de dispositivos (compilados a partir del <a href="https://github.com/raspberrypi/linux">Linux de Raspberry
+Pi</a>), de Raspberry Pi Ltd, que lleva el zip de la versión.</p>
+<p>Raspberry Pi es una marca de Raspberry Pi Ltd. SAM Coupé pertenece a sus propietarios.</p>
+
+<footer>MetalCoupe 0.5.0 beta · © 2026 David Programa · <a href="https://retrometalproject.github.io/launcher/es.html">Guía de RetroMetal</a></footer>
+</main>
+</body>
+</html>
