@@ -7,7 +7,7 @@ the project's signed [catalog](https://github.com/RetroMetalProject/catalog). Yo
 anywhere on the card. The SAM's ROM comes with it, and SAMDOS 2 for disks without a DOS; neither is under the GPL
 (`LICENSES.md`).
 
-This is the source of MetalCoupe 0.5.0 beta (build `1b652254`, shown in its ABOUT).
+This is the source of MetalCoupe 0.5.0.1 beta (build `3c67d027`, shown in its ABOUT).
 
 **MetalCoupe is not the official SimCoupe.** It uses the core of [SimCoupe](https://github.com/simonowen/simcoupe) 1.2.17,
 modified for the Raspberry Pi. Its author gives it no support: please report its problems here, not to him.
@@ -42,7 +42,7 @@ for the Raspberry Pi 4 Model B and 400 and `kernel_2712.img` for the Raspberry P
 Pi 4's start code (Circle's `boot/armstub`). `release.py` packs them into `out/release/`, one zip for every model as
 the catalog offers it (MetalCoupe's folder on a RETROMETAL card, `APPS/metalcoupe/`), with `SHA256SUMS`.
 
-**Releases:** GitHub Actions builds each tag, `v<version>` (this one `v0.5.0-beta`), in these steps and publishes the
+**Releases:** GitHub Actions builds each tag, `v<version>` (this one `v0.5.0.1-beta`), in these steps and publishes the
 zip. Built with the same toolchain, in any folder without spaces in its path, the kernels are byte-identical to the
 release's.
 

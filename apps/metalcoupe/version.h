@@ -7,6 +7,6 @@
 #ifndef RM_METALCOUPE_VERSION_H
 #define RM_METALCOUPE_VERSION_H
 
-#define METALCOUPE_VERSION	"0.5.0 beta"
+#define METALCOUPE_VERSION	"0.5.0.1 beta"
 
 #endif

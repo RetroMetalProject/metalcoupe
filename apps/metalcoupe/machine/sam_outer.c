@@ -26,6 +26,6 @@ const emu_outer_t sam_outer = {
 	{"The SAM Coup\xE9 for the Raspberry Pi",
 	 "Built on Circle (Rene Stange) and circle-stdlib (Stephan M\xFChlstrasser); SimCoupe (Simon Owen, Allan Skillman, "
 	 "Dave Laundon), with Dave Hooper's SAASound, Ivan Kosarev's Z80, Dag Lem's reSID and Shay Green's Blip Buffer.",
-	 "ROM 3.0 by Dr Andy Wright; SAMDOS 2 by Miles Gordon Technology. The disks are yours, in SAMCOUPE.", 0},
+	 "Put your games in the SAMCOUPE/ folder. ROM 3.0 by Dr Andy Wright; SAMDOS 2 by Miles Gordon Technology.", 0},
 	2, s_Controls,
 	"MetalCoupe", METALCOUPE_VERSION};

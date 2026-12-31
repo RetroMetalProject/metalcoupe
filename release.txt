@@ -5,15 +5,15 @@
 # version: the catalog's; build: its ID, as ABOUT shows it; tag: the release's, which the workflow checks
 # channel: the catalog's (the third number even, stable; odd, test)
 id metalcoupe
-version 0.5.0-beta
-build 1b652254
-tag v0.5.0-beta
+version 0.5.0.1-beta
+build 3c67d027
+tag v0.5.0.1-beta
 channel stable
 licence GPL-3.0-or-later
 source https://github.com/RetroMetalProject/metalcoupe
 firmware 0641c5bf25d185d5bf25d8dcafd1da6dc8fdbf68
 
-zip metalcoupe-0.5.0-beta.zip pi3,pi4,pi5
+zip metalcoupe-0.5.0.1-beta.zip pi3,pi4,pi5
 keep cmdline.txt
 keep video.txt
 file APPS/metalcoupe/COPYING card/COPYING 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
@@ -30,8 +30,8 @@ file APPS/metalcoupe/bcm2712-rpi-cm5l-cm5io.dtb firmware/bcm2712-rpi-cm5l-cm5io.
 file APPS/metalcoupe/bcm2712d0-rpi-5-b.dtb firmware/bcm2712d0-rpi-5-b.dtb 9003c3b6243a0fa0b19b30ac6cae7e9f5fe8dc93d9342064a2623f4916040abd
 file APPS/metalcoupe/cmdline.txt card/cmdline.txt f23a632541be32bfa47c0f9a3b6299fda1b7f8b73364cc5eb5598c81d1d4c296
 file APPS/metalcoupe/info.txt card/info.txt e4fefe47956add9458ae43fd6050e1abe2543c59376126f66710f4c3221325ab
-file APPS/metalcoupe/kernel8-rpi4.img out/kernel8-rpi4.img 076b4d6ee2e60d85199f7091544748a8a9c7b7bbabc2d1ca4e45cfd0af92e46f
-file APPS/metalcoupe/kernel8.img out/kernel8.img 0aa239866091ee6875428097134c6feef3fb585fa29775095b8ea6f071b83dd2
-file APPS/metalcoupe/kernel_2712.img out/kernel_2712.img 3394b02fe2c2b026a35355cf1e9a4845601b0a0f69b047e5684197b70038bb4f
+file APPS/metalcoupe/kernel8-rpi4.img out/kernel8-rpi4.img a6b31aee12bfad30fea36de9eebf9233dd0bee24bd14a7c9e440fd8b9a6d5ead
+file APPS/metalcoupe/kernel8.img out/kernel8.img 8f324859e7dcc658806c7a7ed44cef4b2b78fc6c0472f8514f1511907f9ee79e
+file APPS/metalcoupe/kernel_2712.img out/kernel_2712.img 8118364cba3230f60f2e3d2c81da6cdb059992521e371028a6a1eee0a3af4816
 file APPS/metalcoupe/overlays/bcm2712d0.dtbo firmware/overlays/bcm2712d0.dtbo b73210c9256ff4b4963365f9acc49c0f7449f17eeddf21355e23dd011da899ec
 file APPS/metalcoupe/video.txt card/video.txt 91e931e2df38cf9222bed1945d9092c9a9d29b2b9a9c3bad4b668125f0bb3531
